@@ -1,0 +1,22 @@
+{
+  "face_crop": [
+    260,
+    340,
+    560
+  ],
+  "shots": [
+    {
+      "in": 50,
+      "out": 106,
+      "file": "cutaway.mp4",
+      "offset": 0
+    }
+  ],
+  "titles": [
+    {
+      "in": 58,
+      "out": 104,
+      "text": "核对订单"
+    }
+  ]
+}
